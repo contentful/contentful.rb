@@ -20,7 +20,7 @@ Gem::Specification.new do |gem|
     gem.add_dependency 'http', '> 4'
     gem.add_dependency 'json', '~> 3.0'
     gem.add_development_dependency'term-ansicolor', '~> 1.12.0'
-    gem.add_development_dependency 'public_suffix', '< 7.0.6'
+    gem.add_development_dependency 'public_suffix', '< 7.1.1'
   else
     gem.add_dependency 'http', '> 0.8', '< 7.0'
   end
